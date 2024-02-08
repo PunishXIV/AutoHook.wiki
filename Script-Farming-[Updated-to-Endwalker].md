@@ -1,5 +1,6 @@
 ## White Script Fishing
 -> Bait: Versatile Lure
+
 -> Location: 
 Import:
 ```
