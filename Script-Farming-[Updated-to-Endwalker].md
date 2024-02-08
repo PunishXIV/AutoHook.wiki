@@ -1,4 +1,6 @@
 ## White Script Fishing
+-> Fish: Fleeting Brand <img src="https://github.com/PunishXIV/AutoHook/assets/157606619/6bc5e237-c902-4eea-8376-2ae776c84849" width="16" height="16">
+
 -> Bait: Versatile Lure
 
 -> Location: Mare Lamentorum - The Sea of Stars (22.2-31.8)
