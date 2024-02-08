@@ -1,4 +1,4 @@
-## White Script Fishing <img src="https://ffxiv.gamerescape.com/w/images/thumb/f/f0/White_Gatherers%27_Scrip_Icon.png/36px-White_Gatherers%27_Scrip_Icon.png" width="28" height="28">
+## White Scrip Fishing <img src="https://ffxiv.gamerescape.com/w/images/thumb/f/f0/White_Gatherers%27_Scrip_Icon.png/36px-White_Gatherers%27_Scrip_Icon.png" width="28" height="28">
 -> Fish: Fleeting Brand <img src="https://ffxiv.gamerescape.com/w/images/0/07/066472_hr1.png" width="16" height="16">
 
 -> Bait: Versatile Lure <img src="https://ffxiv.gamerescape.com/w/images/thumb/c/c9/Versatile_Lure_Icon.png/30px-Versatile_Lure_Icon.png" width="16" height="16">
