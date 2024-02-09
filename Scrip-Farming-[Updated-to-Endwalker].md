@@ -1,21 +1,21 @@
-## White Scrip Fishing <img src="https://ffxiv.gamerescape.com/w/images/thumb/f/f0/White_Gatherers%27_Scrip_Icon.png/36px-White_Gatherers%27_Scrip_Icon.png" width="28" height="28">
+## <img src="https://ffxiv.gamerescape.com/w/images/thumb/f/f0/White_Gatherers%27_Scrip_Icon.png/36px-White_Gatherers%27_Scrip_Icon.png" width="28" height="28"> White Gatherers' Scrip
 -> Fish: Fleeting Brand <img src="https://ffxiv.gamerescape.com/w/images/0/07/066472_hr1.png" width="16" height="16">
 
--> Bait: Versatile Lure <img src="https://ffxiv.gamerescape.com/w/images/thumb/c/c9/Versatile_Lure_Icon.png/30px-Versatile_Lure_Icon.png" width="16" height="16">
+-> Bait: <img src="https://ffxiv.gamerescape.com/w/images/thumb/c/c9/Versatile_Lure_Icon.png/30px-Versatile_Lure_Icon.png" width="16" height="16"> Versatile Lure
 
--> Location: Mare Lamentorum - The Sea of Stars (22.2-31.8)
+-> Location: Mare Lamentorum - The Sea of Stars (22.2-31.8) - The Frozen Fissure
 
 ```
 AH3_H4sIAAAAAAAACu1Y224iORD9FatfdleTiegkwJC3DCETJHJRIJuH0WrlNAVtpdNGtjsJg/j39aXtpi80sCDtrnbeUFXZPqdcdVzNwrtIBO1iLnh3MvXOF14vxs8RXESRdy5YAkfeJY1FF8cBRDeUBqE1qzUDEkO2Zmxd32ajkAEPaSRNjbU7XEM0G8GH8M4978i7xa9yLw0Hqb2R3vzI68s9Tr50crtePNM3yPABz+0+wRGX9otAEBqP5jMZ6S8N4DRi4ekfJzns6bIceL+xI/xHDkhHoX7fgm992R/8XRzNdUQ/FglRPhdaS+DvZN+EpeA77cNkvhsmryrdfyYcnkKIHY/eRwAw5hrqIe7CeDnqJoxBLByblKHGYbid+Y2zHcgZcyU3GkUQiAN3gt3VgfX3u4kzh5aNCZbtvfD68Rswa7hnhDIi5uXCquBytmtj2FMNG/+k1aps6fTobficpHyuCA97c+Abm7nZPEQBqeOQPs9dTPMgVXSDX2AYkon4iomuJWXg1jAUOHiRHOVZ9SS3oTgKCUevZBoKFNB4EpFAoHciQqT7fxTiiOCXXzi6wm+UZdQdQqQhOnnbKQE1GnGPBQEZmt2kS0HmStc/wEQd18Msmo+Igteor9hm6xC373C4y28d5PJl8/2ALhbmdXo0GmkEv38Xdy8db+lSb8GTvK3+WAIkAY7UBlUB6qA3GEZ4tt1jcbKHwh4jmxqE4zFyF6dLRRZXFKGYCvQMSD4AY/Qu6SFNGmnWCGusK4nOfCuFdphkpwXOTXnLfOcMttNOj/L2BwjkcTLeb24otdP9e7DUamlayr1pU3O2bw/K5PQ+BMO5OTCrlOE7niks7uH+hkk2hCjPiKqYgn9hkffGRNzYvvmsrqK044Cu1HHFjsa/Ycd7mQFYg9L4KnF6n73K9TlMletNhFuvxXomH24mG9N0yJpMVUZtka/CujVZq4zaKnd16FczUBlXyGMd1pq9XE6XNizF/RQSAWgYMDLj6NffgXGpOhGgT+gqAhAknqKvTArQJ6dG/f5vEtGAcHE3UdmRnf29NKcph3rYVzKU7T1ImPsQ6bT9tsR0TenLE+CXYpNYezbd5s+x/svr0fW6tVq9pTxWqHcx5PZutCZKNbWKVE9Uu5O3rXxCZM6hYDSeVsA1jjpCJiJHqejcwCkfVM/KxOqn97RozTGz7gFMIR5jNq9KuHPWEXRB667NBWzgWYqrp+rCi2zLqG2EfP27CRf01XnUmtXh4JImEn/ROpINVbYqvqXJK7UrCmsnEBswTNgEB3l2AzAjOw+wenhS6w3+UGPcJURY0vU7x/KNvSHxqs0/bhuC8hNO2dnqYmtMgxvp+irzUNDZxUQA6+JEPr/ZC5e3D8irmsN941CQpboMBUgmjeUfVlLSF/W7MxgZKUtMQV7ycpXKy2nrrH263BWhGkcKN7HQfxjIXD3GY2DZFRootbNL5UeSLcxsfLmToxAjY+AovWOkLzn3R4gDpf/QsSNzs7P/FJerq8VBptqMUAn2CqUC2ZTQ/h+AP/+Y+if+mLITVcX4tNUk1qVJnEqEm3h45XxTGoyypbcgKy+PU5seIALMM4UsqZDfWB5tkpkHmFJBidwmU5jmzgrjby0w23xmVktMTUP+mxSmQjKrBaZOMn8qzP/lr+//tsLIOWf5F6Tpk8giGgAA
 ```
 
 
-## Purple Scripts 
-Fish -> Lunar Deathworm 
+## <img src="https://ffxiv.gamerescape.com/w/images/6/6a/Purple_Gatherers%27_Scrip_Icon.png" width="28" height="28"> Purple Gatherers' Scrip 
+Fish -> Lunar Deathworm <img src="https://ffxiv.gamerescape.com/w/images/0/07/066472_hr1.png" width="16" height="16">
 
-Bait -> 
+Bait -> <img src="https://ffxiv.gamerescape.com/w/images/thumb/c/c9/Versatile_Lure_Icon.png/30px-Versatile_Lure_Icon.png" width="16" height="16"> Versatile Lure <img src="https://ffxiv.gamerescape.com/w/images/thumb/a/a3/Tome_of_Ichthyological_Folklore_-_The_Sea_of_Stars_Icon.png/30px-Tome_of_Ichthyological_Folklore_-_The_Sea_of_Stars_Icon.png" width="16" height="16"> Tome of Ichthyological Folklore - The Sea of Stars
 
-Location -> 
+Location -> Mare Lamentorum - The Sea of Stars (31.0-32.1) - The Chlorophospond
 ```
 AH3_H4sIAAAAAAAACu1aUW/iOBD+K1Ze7qVbEVpo6RsHdItE21Wh14fT6uQGQyxSG9lOWw7x38+OEychJtDC7RVd+lTNjMffN/aMJzZLpx0K2oFc8M5k6lwtnR6BzwFqB4FzJViITpwuJaIDiYeCW0o9PxGrMQNMUDpmnKi+z0c+Q9yngRS5Gz3coGA+Qu/CuXKcE+cOvkhfERygfIPI+YnTlz7ql62c1/YzfUUpPsRz3icw4FLe9gSmZLSYS0t3pQHHFksn+qeewx4Py4Ov1T4G/5EjEFmBfj8B37zcH/w9CRaRRZ+IECudMS0lUPtE9LVZDL51cZjId/zwRYX7r5CjJx8Rw6P37iE05hHUQ6yF1nLQCRlDRBg2McMIh+Z27tbOP0BOi63caBAgT2zdTR9cjMStQevutxTnBi4bYyjze+n0yStiieAHw5RhsUh8lmV1/aOJkUyqybj1ZtOa0jHsXejUYzrXmPu9BeJbw99oHGIDqelANJ9Zl8ZBdtEtnKGhjyfid4ijvaQEPBEMBfRmkqOcq5zkLhRHPubgBU99ATxKJgH2BHjDwgdR/o98GGA4+42Da/hKWUrdIAQRRFPePhSAkhrxAwqMpGm6kiYEqSoe/4AmaroeZMFihBW8WvmObTQPsfoGh1n85kEWX+be36gDhT6dHnWN1AW/f086XcNbqtRZ8CRXqz+WALEHA+XAZqAmekXDAM53Oyx2TGpriE5BEhoAyRiYhYu2itxcQQAIFeAZAXkAjMGbpAci0iBiDWCENRPoVJfZaIcJdrzBud7eMt45QZJpZyd5+QPy5HTS3m1s2WpNt7Z/FhaSLQ5MMTuT4JzvWVDdlYxP710wmGsF080yfINzBcac3d8hTvsQpRlRZbOmXybQe2MsbpPU+aZWo+BxQDNb2eJR67d4/CFDgDag1DorTuebYx2fw2Qdry3M+Khez+XRzWRu6iTZECmr1Q7xWhu3IWpWq51iV4Y+GwGr3Vocy7CW+DIxXSVmMe5BSCADXQSF/0aZauYGmIv7ieIt0/bPwueIUqhTO8O948sjg0HwpB2oCJw1G62GnOuG0tkTgrM1J4k47Vvt+u7N6GaDKirLsu5ZyvK6yd39aIOVSlVlqc6ei1Zelvk2SJVDwSiZWiBpRRkfbbGBkVZu4ZQ3KmelbdUnR3NdmCNWO9PqAZoiMoZsYQFndGX0jNEGhka/hWTBrpynMc+SySkKdOWZ3gm5oC9Go8Zkj/wuDSX8demI4XlRqugW+qlYrihs7CsSg2HIJtDLsxsg3YhzD6qzJJbewnfVnHVRACVd9/K0lf27lAt9i0nGonZa02zlV5oSs6ynRJi1lcNt4qGg8/ZEINaBoTxf0xMsLx/gF9Vqu1qh8GMyHQokadVWJ7sUkj8Q4zKUAQKDkJnritaFe1GVkqqUVKXk3yol9Uac/V+0ePxMupK43d6tK5GdvYehaUjOL2rH1JDkDu6qH6n6ka/ej5wdSxHRdaJYQ9bqR5/LPmQ4w/O5hJ0WkebqE3DWgr6MXiBkXB7JGLHCapVeK53tdu96Ly9XGB4jDuL1BNGC5p5WDKroiSi5hGu09r8Xyu2h8hct+zVZUhJthAqwM5TWyMaE9r9Srp66/ounruSCxnIbs9PFToeGJK4H5gKFJyCytyXRdTyZQpXoqWk6/A7J3ZfHGokeUIAgTzN3pw+ftTrTDp4xoWBAoQmeqjOXVZ35fJ3Z4z7+69YZ288BjulF3YJ/7wf1Q2D/X1SZa+VoomSmxDSrEnPYVqZx7BWm+tGOOo7f4IIfTS9jefopvBn9mgpjv2+pPpWqFqZqYY70Q+mXFZefq38AJHmnxjsrAAA=
 ```
