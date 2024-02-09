@@ -69,5 +69,12 @@ AH3_H4sIAAAAAAAACu1Y3XPaOBD/VzR+uYejHT4ChbxRkzbMQJOp3clDJw+KLbAGIzGWHMox+d9vZVmy
 ```
 
 ## Step 5:
+_**Location for both**_
+Rak'tika Greatwood (25.4 36.2) _**[off the cliff here]**_
+Fish -> Deadwood Shadow
+Fish -> Deadwood Shadowere]
+Fish -> Deadwood Shadow
+Fish -> Ronkan Bullion (Fish result from mooch)
+Fish -> Golding (Mooch fish)
 
 ## Step 6:
