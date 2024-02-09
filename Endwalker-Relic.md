@@ -2,8 +2,6 @@
 
 Fish #1: Platinum Seahorse
 
-Bait: Select Bait Balls
-
 Location: Lakeland [12.7, 25.2]
 
 Bait: Select Bait Ball
