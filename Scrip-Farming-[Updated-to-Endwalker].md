@@ -28,7 +28,7 @@ AH3_H4sIAAAAAAAACu1aUW/iOBD+K1Ze7qVbEVpo6RsHdItE21Wh14fT6uQGQyxSG9lOWw7x38+OEych
 
 → Hole: Northeastern Bekko (Lv.90 Teeming Waters, 37x, 14y)
 
-→ Identifier: Large Shadow, Slower Speed
+→ Identifier: Large Shadow, Slow Speed
 
 Visland Route to run between all the nodes
 ```
