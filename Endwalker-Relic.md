@@ -100,7 +100,7 @@ Fish #1: Little Bounty
 
 Fish #2: Saint Fathric's Face
 
-_**Both are located at:  **_ Saint Fathric's Temple - Il Mheg (X: 35, Y:26)
+_**Both are located at:**_ Saint Fathric's Temple - Il Mheg (X: 35, Y:26)
 
 Bait: Select Bait Ball
 ```
