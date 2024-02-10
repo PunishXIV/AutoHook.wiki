@@ -19,7 +19,7 @@ AH3_H4sIAAAAAAAACu1YW2/qOBD+K1Ze9oUeQYEW+kYD5xQJSlVS9eFotXITQyxCHMUOLYv47+tL7JAL
 ```
 ## Step 2: Crystalline
 
-### ish #1: Mirror Image
+### Fish #1: Mirror Image
 
 Location: Handmirror Lake - Il Mheg (X: 3, Y:21)
 
