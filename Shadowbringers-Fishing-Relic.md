@@ -1,5 +1,12 @@
 ## Step 1 : Skysteel Tool + 1
 
+Thinker's Coral
+
+Location: The Dravanian Hinterlands (X: 20, Y:20)
+Fishing Hole: Thaliak River
+Bait: Signature Skyballs
+Conditions: Any weather and any time of the day
+Bite: Weak, ! Bite
 
 
 
