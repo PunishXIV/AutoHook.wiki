@@ -6,9 +6,6 @@ Location: The Dravanian Hinterlands (X: 20, Y:20)
 
 Bait: Signature Skyballs
 
-Conditions: Any weather and any time of the day
-
-Bite: Weak, ! Bite
 
 
 
