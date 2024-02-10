@@ -1,6 +1,6 @@
 ## Step 1 : Skysteel Tool + 1
 
-Thinker's Coral
+Fish: Thinker's Coral
 
 Location: The Dravanian Hinterlands (X: 20, Y:20)
 
