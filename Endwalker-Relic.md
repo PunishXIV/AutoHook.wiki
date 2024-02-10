@@ -1,6 +1,6 @@
 ## Step 1: Augmented
 
-Fish #1: Platinum Seahorse
+### Fish #1: Platinum Seahorse
 
 Location: The Source - Lakeland (X: 15.7, Y:25.5)
 
@@ -9,7 +9,7 @@ Bait: Select Bait Ball
 AH3_H4sIAAAAAAAACu1YW2/iOhD+K1Zezku7Ki1tad9Yym6R6EWFqg+ro5WbGGIRbOQ4bTmI/37GduxcCbDwuG9oZjz+vhnPJay8biJ5D8cy7k2m3u3K6zP8HpFuFHm3UiTkxLvjTPYw80n0wLkfWrE6M6SMZGcCq/q5GIeCxCGPQNTa6OGeRIsx+ZLereedeI94Dr40HKR8I+38xBuAj/POTcFr951/kAwfiQveJziKQd71JeVsvFyAZWttAKcWK0//OC9gT48VwJ/tB/41JkhbocHAQr/qHA79iUVLbTFgMqFK50yPCV/H3pil4G+ujxP3XpjMVbB/JzF5CwlzPPpfPiFBrKEeTsVoY9RLhCBMOi4pP43CMGu3ztp7UDPiWmY8iogvt1XBnpmwXh3Y1mF5aDu0IqAYSnvlDdgHEVbwLCgXVC53e1Z7lrS91JC5arUPJHOekvlB47C/JPFxqnjL21GXIX2by8nlUR7QA56RUUgn8jum+hkpQWwFI4n9GTCEuw6nOA5pjOZ0GkrkczaJqC/RJ5Uh0oU/DnFE8eyfGP3AH1xk1B1CpCG6vrZXABqawzOWlIBplkcXgkyVnn8hE3VdH4toOaYKXr5x/Gnhbcm9Q+FSf3WU1EPV/Ud6WJqR9Gpao+nzgyfWu3OsQaVGwBvkahAAQOrjSDmoM1AXfZBRhBdHnBG1AfqGbGAQZgFySdPPBB5WFCHGJXonCLp+gD6BHNKUkeaMsEaaC3Omyz2y44Q6fdyxedoQ7YLAVtnFSVH+Qny4Duxbl8d4Zs31VymzNCzVurShaR9afxCc/pcUuLD6Ze9k9IkXCoub1j8xzTYPpRlzZVPSryzyfkDlg62aU5WKischz73iGo9Gv8XjM0SAbEBpdLU4vVOv9nwBU+15Y+HO60a9gHktoCxNhWyIVK3VDvEqndsQtVqrnWLXhD4fgVq7UhybsDb4cjFdW7MU90iSBWqh7il6jqDfsGSORgSHXMSKzJDG8mmiYgD1+6uyhCmFGt25OIyIWq1Mk/qO4TvHROSi0znrwN33nM/eCJ6VHFlxtrnW6+/ux/cbVLpDQxOs6dBlk8en8QYrVbrKUo2h65uiLPd1kClHUnA2LZd2pmkiZCw2UDLKLaSKRs20jK2erxdlaYGaVQ/JlLAAi2UdO6dsIuiMNnB0+i00K3bNTJ15mWwVtLWACd9LYsnnTqPO5BeAO54A/LJ0LOiiKlV0K7tVKlcUNm4Z1mCUiAn2i+yGxKzksY/VeEmlD/hLLWp3JMJAt/MNJuUDZTnRmRIpevB1psQif9QK87ZwvE48knzRnUgiejiBEZtNsaJ8SOdqz24ZhQJM2VT1GHCz/tc2lHRq/nIC00SqDabUXO6xCGCFYcHSzunr9vnl+g/QlVKw0n8CQJheWUBEJXeNK97F5U7ryROsOoIGJEZpdpFOb+HfDYdK/0djF+LLm8O3tMKLav6YPj/bk08FdY5RiWvK5/Bvu33/amrtRurvn02N35N2YarZjnZatHo8YWl3cAsNLBY160tl78mOPhJ4eUWcWvQCmweGrSVf++UGtP4fdLxPxJIVAAA=
 ```
 
-Fish #2: Clavekeeper
+### Fish #2: Clavekeeper
 
 Location: Seagazer Shoals - Kholusia (X: 16, Y:35)
 
@@ -19,7 +19,7 @@ AH3_H4sIAAAAAAAACu1YW2/qOBD+K1Ze9oUeQYEW+kYD5xQJSlVS9eFotXITQyxCHMUOLYv47+tL7JAL
 ```
 ## Step 2: Crystalline
 
-Fish #1: Mirror Image
+### ish #1: Mirror Image
 
 Location: Handmirror Lake - Il Mheg (X: 3, Y:21)
 
@@ -28,7 +28,7 @@ Bait: Select Bait Ball
 AH3_H4sIAAAAAAAACu1YW2/iOhD+K1Zezkt3BS20tG8sZVskaKtC1YfV0coNhliEOLKdthzU/37GduJcCXTJ06pvaGY8/r7x3MjW6UeSDbCQYrBYOldbZxjgF5/0fd+5kjwiJ841C+QABy7xJ4y5XiJWZ8Y0IOmZeaK6CWceJ8JjPohaOz3cEj+ckXfpXDnOiXOH1+BLw0HKN9LOT5wR+DjtXea89l/YK0nxEZHzvsC+AHnflZQFs00Ilu0PAzi22Dr6x2kOe3wsB77d+iT8J0GQtkKjUQL+vHc8+PvA32iLUSAjqnTWtJbAn0TfmMXgLy+aifzAi9Yq3L8jQZ49Elgew3eXkLnQUJt4C6MVaBBxTgJp2cQMNQ7DrdNudT5BzogruTHfJ65suBISrxZs+7iX6Fi0fE4xlPfWGQWvhCeCB04Zp3JTTqwmuJg7DZfzdudILqcxl59UeMMNEXsLudttInnUdUjfZx+l20gGTfCKTD26kD8w1XmkBCIRTCV2V8AR7qoneQjFmUcFWtOlJ5HLgoVPXYneqPSQrv2Zh32KV/8I9BO/Mp5StwiRhmhb26cCUNMfHrCkBEzTl7QhSFXx+UeyUNcNMfc3M6rgteqztXvexOtbHPbxzxt5fCi8/8gASzOZnkx/NM1+dB8Mri1vUKk58AyvNZoDQOpiXzmoMlAXvZKpj8PDBsXpEd31O0pCg3AwR/bhdKpAcvk+CphELwRB85+jN6CHNGmkWSOssWYCneoyidZMsOMEFya9Id45QVJpcFdO/khcuA7s2909qXZ2fA2WSi0OS7k2k9B0jq1BCM7wXXKc2wHTTJm+4VBhsUP7BtN0AVGaGVM2Bf02QT6cUzlJ6uabeoqSxzHL5HGFR6Pf4/EBIkB2oDS6SpzON6fyfA5T5XljYc/rZh3C0OZQmKZCdkSq0uqAeBXO7YhapdVBsatDn41ApV0hjnVYa3zZmH4kZjHuqSQhOu2jCeWcM45Ga7xUNMZUyPuFYg+V+6u0gymFGtyZCEyJ2qxMe/qB4a+OicVZr9fqwa23jK2eCV4VHCXidHWt1l/fzm53qHR3hvZX0Z2LJnf3sx1WqmiVpRpBF5d5WebvQaqcSs6CZbGoU00dIWOxg5JR7iGVN6qnZWz1bD0rSnPUEvWYLEkwx3xTxc4q6whaox0crX4PzZJdPVNrXiRbBp1YwHQfREKytdWoM9nhf80igF+UzjgNy1JFt7RZxXJFYeeGkRhMI77Abp7dmJiVXLhYDZZYOsHvak27Jj4Gur3vMEInNMiIWkqk6MGfMyXm2aOJMGsLx6vEU8nC/kISPsARDNd0fuXlY7pWW3bbKBRgGixVdwE3H/8mDSWel7+swDSRcoMpNBfVnjLdyTSWi0vVWD6Nr/AIW/0dAAL1FMwJL71e7YJ3dtg/oHtYczidE4Hi90X6gXMfOCwq/aEmWYe7l8dvaLmc2jaysaaESrAzlApkY0LH/7n7+uC054OT/4Y3ovlPTsm+VLEcHbRnDVgUxC3C7jOicnsprT3p0TsCuZfHqUWPsH5gkdZtRRc62ddlbjjZoOmKhiF0yzhwF50LOPnVZf60y1T8nftqMn/DV+2vJlO96nz8D+rLaFb/GQAA
 ```
 
-Fish #2: Spangled Pirarucu
+### Fish #2: Spangled Pirarucu
 
 Location: Lake Tusi Mek'ta - The Rak'tika Greatwood (X: 7, Y:29)
 
@@ -39,7 +39,7 @@ AH3_H4sIAAAAAAAACu1YS28iORD+K1Zf9pKMIE/ILSHMBAlCFIhyGK1WTmNoK42NbHcSFvHft2y33fSD
 
 ## Step 3: Chora Zoi
 
-Fish #1: Gold Dustfish
+### Fish #1: Gold Dustfish
 
 Location: The Nabaath Severance - Amh Araeng (X: 31, Y:31)
 
@@ -48,7 +48,7 @@ Bait: Select Bait Ball
 AH3_H4sIAAAAAAAACq1Xy27bOhD9FUKbbpLCj9h1snNlNzFgN0GlIouguGBkyiIsi4JEJXGN/HuHoki95eTaO2HmcHjOcIZDHYxpwpmJYx6b7sa4ORjzAD/7ZOr7xg2PEnJhzFjATRw4xF8x5njKLNYsaUDyNWvlug1tLyKxx3ww9Vsj3BE/tMkbN24M48L4iXcQK6WDRGyUBr8wFhBjMLkuRZ0+sxeS8yNxKbqL/RjsU4dTFtj7EJD9d0k4QxyM9GNQ4p4tK5Pv9T5H/3dMUIpCi4UiP56cTv4+8PcpYhHwhAqfhnYK6P2P7EtYRv7623kyb3rJTqT7vyQmjx4JtI75m0PIOk6pnuMspDdGZhJFJOBaTaYw5SG1XfV7V58QJ82N2pjvE4cf64RPnoWKqsn2TzuJK802WlMM7X0wFsELiZThIaIsonxfL6zTu1rtKbX0B+PxiQ09yMT8oLE335P4aCePRueoHrEdSvfTpzI6Swmt8JZYHnX5d0zTQhKGWBksjp0taIS9ukV+RKLt0Rjt6MbjyGGB61OHo1fKPZQ2v+1hn+Ltlxj9wC8syqVrhiilqO+2TyWg44J4wJwSgOYnqVOQu7L1v4grtpvjyN/bVNDrdZfraHyO09c89OGPz3L40Hl/iYm5HE2/5QUpb/vFfWDOtG5wiUHwCKe1WANB6mBfBGgCiI1eiOXj8GOTYnDC9foVqdQgHKyRPri0VKC4fB8FjKNnguD2X6NXkIdS0ShVjXDKtZDo3FcotPMkOyvwWJY35LtkUJ02vCjbfxEHtgN8f3Sk1Ian92Ct1bK01HtTpebq1B6E5MzfeIRLj8C8UqxXHAouemrfYpq/QITHZgJT8R8U8/ma8pXqm0txFLWIS1ao44aI0n8k4gNkgLSwlL5Gnsal0bi+xKlxvUTo9ellHcLUjqAxZYe0ZKoR9YF8Vda1ZK0R9aHcdbEvZqARV8ljF9eOWDqn7wqW8bY4CdFwii7RLVQ5miUxd2Egw55LGvN7V+iH3n2qPcOEQ4zuQg4sIh5X8oL6juFvR2ZjOJn0JrDvHWPbR4K3lUDKnL9em/2zO/uuxZXez3ABNtzPVcjPe7sFJdpWIMUQ+nZdthX+EHKnxSMWbKptnXu6BElEiyTpPCKqDOqWJbHpdB1WrSVpyr0kGxKscbRvUqedXQI1qEWj9h+RWcN1K9Xwqtg6aYWA+W5C1bOd9og1xfE/YwnQr1rtiIZ1q5Bbe1tldiGh9Y2hAFYSudgpq1sS+SiPHSxGS2Zd4TfxUJsRH4PcyVcYoisaFEw9YRLy4P9MmGHU5kuVsYiF5U1mi7Nw6nISmTiB8ZpPsLJ9SXfinQ2/McIhCNNgI+4XCPP+R10o2cR80gZ5iTz9ef8HjO4v2zgRAAA=
 ```
 
-Fish #2: Forgiven Melancholy
+### Fish #2: Forgiven Melancholy
 
 Location: The Isle of Ken - Lakeland (X: 9, Y:37)
 
@@ -59,7 +59,7 @@ AH3_H4sIAAAAAAAACu1Yy24iOxD9Fas3s0lGkCfJLgEyQYIkCkRZjK6unMbQVjo2st1JGMS/37LddtMP
 
 ## Step 4: Brilliant
 
-Fish #1: Gonzalo's Grace
+### Fish #1: Gonzalo's Grace
 
 Location: West Caliban Gap - The Tempest (X: 6, Y:13)
 
@@ -68,7 +68,7 @@ Bait: Select Bait Ball
 AH3_H4sIAAAAAAAACu1YS28iORD+K1Zf9pKMIAEGcmOASZAgiQJRDqPVymlM2qKxkdudhEH89y3bbTf9oCED0l72hqrK5e+rcj2ajdeNJe/hSEa9+Zt3s/EGDL+GpBuG3o0UMbnw+pzJHmY+Ccec+4EVqzMjykh6ZmZVt6tpIEgU8BBE9b0e7ki4mpJP6d143oV3j5fgS8NByjfSzi+8Ifi4ancyXruv/J2k+EiU8T7HYQTyri8pZ9P1CizrWwM4sdh4+sdVBntyLAu+Vvsa/OeIIG2FhkMLvtU+HfwDC9faYshkTJXOmVYSqP1B9I1ZAr7z/TyR7wXxUoX7nzgiLwFhjsfg0ydkFmmo58iF0UaoFwtBmHRsEoYah+HWqNcaXyBnxKXceBgSXx6qhC/mwnp1YOunZaLh0IoZxVDeG2/I3omwgkdBuaByXXxYp1e1vdNwqV+1WicW9FVC5ieNgsGaRAcrudk8x+tR1yF9n8tK8yxPaIwXZBLQufyBqX5IShBZwURifwEc4a5qksdQnAY0Qkv6FkjkczYPqS/RB5UB0sU/DXBI8eKvCP3E71yk1B1CpCG63valAFQ0iEcsKQHTNJMuBKkqOf9E5uq6ARbhekoVvEPNo9k6R/odEJf91lmyD6X3m/SwNLPp2XRI0+6HD6zXd5xApSbBC6RrOAOA1MehclBmoC56J5MQr46q6KsT2us3ZCODMJshlzj9VOBxhSFiXKJXgqD7z9AHsEOaM9KkEdZQd+Kc6nYe2nlinTzwyDxvCHdGYCvt+iIrfyI+XAf2ddVHquJ4fXoNFkotCUuxNm1oGqfWIARn8CkFziyBaS1NPvBKYXFT+xbTdANRmilXNjn9xiIfzKgc27K5VKkoeBzxnWdc4tHoD3h8hAiQPSiNrhSnd+mVns9gKj1vLNx53axXMLUF1KWpkD2RKrU6Il65c3uiVmp1VOyq0O9GoNQuF8cqrBW+XEy31izBPZFkhRpddIluOfuNQw6VcCuw7scjGsmHuYoAVO+vwiKmFGp470RhQtR6ZVrUDwzfOyYe1+12rQ0333G+eCF4kXNkxen+Wq7v303v9qh0g4YWWNKg8yb3D9M9VqpwlaWaQt87WdnON0KqnEjB2Vu+sFNNFSFjsYeSUR4glTWqpmVs9Xi9zksz1Kx6RN4Im2GxLmPnlFUEndEejk5/gGbBrpqpM8+TLYK2FjDge3Ek+dJp1Jnd+d/nMcDPS6eCropSRbewXSVyRWHvkmENJrGYQwFm2I2IWcsjH6vhkkjH+FOtan0SYqBbb3yDOTqmbEfWViLFDz7RlFjsnrXCxLaWHC8TTyRfdeeSiB6OYcKmQywrH9GlWrXrRqEQU/amWgy42f5tO0oyNH85gekixQ6T6y7FDqWbS6ddb23/AGIuERv9hwDE6pnNiChksHI/Oe5D6AG2HUFnJEJJipHOceaPDgdK/2Fjl+Jm5/RFLfOsDnzZHbm4poQKsHco5cgmhE7/xvv/j6f/4o8nuzSVbEhHLVs9HrOkRbilBtaLkhWmsPukR+8JvLwsTi16gv0DR2nRlnWh7b+IXwkvoBUAAA==
 ```
 
-Fish #2: Oil Slick
+### Fish #2: Oil Slick
 
 Location: White Oil Falls - Kholusia (X: 29, Y:21)
 
@@ -81,9 +81,9 @@ AH3_H4sIAAAAAAAACu1YW2/iOhD+K1Ze9qVdQQtd6FsL7BaJlqqk6sPq6MhNDLEIMYqdtizqfz9jO3au
 ## Step 5: Vrandtic
 _**Location for both:**_ Location: Mjrl's Tears - The Rak'tika Greatwood (X: 26, Y:37) _**[off the cliff here]**_
 
-Fish #1: Deadwood Shadow
+### Fish #1: Deadwood Shadow
 
-Fish #2: Ronkan Bullion (Fish result from mooch)
+### Fish #2: Ronkan Bullion (Fish result from mooch)
 
 Mooching Fish (needed for Ronkan): Golding
 
@@ -96,9 +96,9 @@ AH3_H4sIAAAAAAAACu1ZTW8iORD9K1Zf9rCZER8hA7llgEmQyCQKRDmMRiun26QtOm3UdoewKP99y3bb
 
 _**It is adviced to Aetherial Reduce both these fish to get components**_
 
-Fish #1: Little Bounty
+### Fish #1: Little Bounty
 
-Fish #2: Saint Fathric's Face
+### Fish #2: Saint Fathric's Face
 
 _**Both are located at:**_ Saint Fathric's Temple - Il Mheg (X: 35, Y:26)
 
