@@ -13,13 +13,12 @@ Bait: Signature Skyballs
 
 ## Step 2: Dragonsung Tool
 
-60] Dragonspine -
+Fish: Dragonspine 
 
-    Location: Coerthas Western Highlands (X: 8, Y:10)
-    Fishing Hole: Dragonspit
-    Bait: Signature Skyballs
-    Conditions: Any weather and any time of the day
-    Bite: Weak, ! Bite
+Location: Coerthas Western Highlands (X: 8, Y:10)
+
+Bait: Signature Skyballs
+    
 
 
 
@@ -27,27 +26,24 @@ Bait: Signature Skyballs
 
 ## Step 3: Augmented Dragonsung Tool
 
-[60] Petal Shell -
+Fish: Petal Shell 
 
-    Location: Yanxia (X: 36, Y:24)
-    Fishing Hole: Plum Spring
-    Bait: Signature Skyballs
-    Conditions: Any weather and any time of the day
-    Bite: Weak, ! Bite
-
+Location: Yanxia (X: 36, Y:24)
+    
+Bait: Signature Skyballs
+    
 
 
 
 
 ## Step 4: Skysung Tool
 
-[70] Allagan Hunter -
+Fish: Allagan Hunter 
 
-    Location: Azys Lla (X: 16.7, Y:12.7)
-    Fishing Hole: Alpha Quadrant
-    Bait: Signature Skyballs
-    Conditions: Any weather and any time of the day
-    Bite: Strong, !! Bite
+Location: Azys Lla (X: 16.7, Y:12.7)
+    
+Bait: Signature Skyballs
+  
 
 
 
@@ -56,10 +52,9 @@ Bait: Signature Skyballs
 ## Step 5: Skybuilder's Tool
 
 
-Flintstrike -
+Fish: Flintstrike 
 
-    Location: Azys Lla (X: 7, Y:35)
-    Fishing Hole: Papus Tree
-    Bait: Signature Skyballs
-    Conditions: Any weather and any time of the day
-    Bite: Strong, !! Bite
+Location: Azys Lla (X: 7, Y:35)
+    
+Bait: Signature Skyballs
+    
