@@ -8,3 +8,4 @@
 * [Shadowbringers Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Shadowbringers-Fishing-Relic) (Work in Progress)
 # Misc
 * [Scrip Farming (updated to Endwalker)](https://github.com/PunishXIV/AutoHook/wiki/Scrip-Farming-%5BUpdated-to-Endwalker%5D)
+* [Ocean Fishing](https://github.com/PunishXIV/AutoHook/wiki/Ocean-Fishing)
