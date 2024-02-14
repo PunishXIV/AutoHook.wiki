@@ -22,7 +22,7 @@ Location: Coerthas Western Highlands (X: 8, Y:10)
 Bait: Signature Skyballs
 
 **The Dragonspine time overlaps with the ogre horn snails, expect to see a lot of them.
-This preset assumes you are over 900gp. **
+This preset assumes you are over 900gp.**
 
 
     
