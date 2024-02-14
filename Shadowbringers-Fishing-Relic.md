@@ -1,6 +1,6 @@
 ## Step 1 : Skysteel Tool + 1
 
-Fish: Thinker's Coral
+Fish: Thinker's Coral (40)
 
 Location: The Dravanian Hinterlands (X: 20, Y:20)
 
@@ -15,7 +15,7 @@ AH3_H4sIAAAAAAAACu1YTW/iPBD+K1Yue2FXpHx06a1L6RaJfqih6mH1auUGQyyCg2ynLYv633dsJ84n
 
 ## Step 2: Dragonsung Tool
 
-Fish: Dragonspine
+Fish: Dragonspine (60)
 
 Location: Coerthas Western Highlands (X: 8, Y:10)
 
