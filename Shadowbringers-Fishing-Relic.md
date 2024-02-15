@@ -82,8 +82,6 @@ AH3_H4sIAAAAAAAACu1Y32/iOBD+V6y83Au7Ii3Qbd9YSrdI/bEqVD1pdVq5wYCFcZDttOVQ//cb24kT
 Fish #2: Pickled Pom
 
 Location: Azys Lla (X: 11.1, Y:30.2)
-
-Fishing Hole: Delta Quadrant
     
 Bait: Signature Skyballs
 
