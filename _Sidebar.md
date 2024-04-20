@@ -2,6 +2,7 @@
 * [Home](https://github.com/PunishXIV/AutoHook/wiki)
 # Big Fishing
 * [ARR Big Fish](https://github.com/PunishXIV/AutoHook/wiki/ARR-Big-Fish)
+* [HW Big Fish](https://github.com/PunishXIV/AutoHook/wiki/HW-Big-Fish)
 * [Endwalker Big Fish](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Big-Fish)
 # Relics
 * [Endwalker Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Relic)
