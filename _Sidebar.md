@@ -10,3 +10,4 @@
 # Misc
 * [Scrip Farming (updated to Endwalker)](https://github.com/PunishXIV/AutoHook/wiki/Scrip-Farming-%5BUpdated-to-Endwalker%5D)
 * [Ocean Fishing](https://github.com/PunishXIV/AutoHook/wiki/Ocean-Fishing)
+* [The Diadem](https://github.com/PunishXIV/AutoHook/wiki/The-Diadem)
