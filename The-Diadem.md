@@ -1,7 +1,7 @@
 # Blustery Cloudtop
 ![image](https://github.com/PunishXIV/AutoHook/assets/35723546/b1aac2e0-198e-4d4f-be68-5369a090661e)
-### Grade 4 Artisanal Skybuilders' Sweatfish
-### Grade 4 Artisanal Skybuilders' Marrella (Rare)
+### Grade 4 Artisanal Skybuilders' Sweatfish & Grade 4 Artisanal Skybuilders' Marrella (Rare)
+
 * Location: The Diadem (x32.5, y9.5)
 * Bait: Diadem Hoverworm
 * Notes: The preset will hook everything, but will Double/Triple Hook (depending on GP) any ! (after 15s) or !!!
