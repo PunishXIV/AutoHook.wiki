@@ -23,7 +23,7 @@ AH4_H4sIAAAAAAAACu1X32+bMBD+VyKeUylAyI++pTRNK6VpNSLtoeqDRxywQjAzpmtX5X/fHWACBJqk
 
 ## <img src="https://ffxiv.gamerescape.com/w/images/6/6a/Purple_Gatherers%27_Scrip_Icon.png" width="28" height="28"> Purple Gatherers' Scrip (Spearfishing)
     
-→ Fish: Kitefin Shark
+→ Fish: Kitefin Shark <img src="https://ffxiv.gamerescape.com/w/images/0/07/066472_hr1.png" width="16" height="16">  
 
 → Location: The Ruby Sea
 
