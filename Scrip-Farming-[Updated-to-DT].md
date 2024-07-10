@@ -25,7 +25,8 @@ AH4_H4sIAAAAAAAACu1X32+bMBD+VyKeUylAyI++pTRNK6VpNSLtoeqDRxywQjAzpmtX5X/fHWACBJqk
 
 → Bait: <img src="https://ffxiv.gamerescape.com/w/images/thumb/c/c9/Versatile_Lure_Icon.png/30px-Versatile_Lure_Icon.png" width="16" height="16"> Versatile Lure
 
-→ Location: Mare Lamentorum - The Frozen Fissure (22.8x, 31.7y) ```/vnav flyto 63.492 22.162 485.056```
+→ Location: Mare Lamentorum - The Frozen Fissure (22.8x, 31.7y) 
+```/vnav flyto 63.492 22.162 485.056``` ([Vnavmesh](https://github.com/awgil/ffxiv_navmesh) required for this command)
 
 
 ```
