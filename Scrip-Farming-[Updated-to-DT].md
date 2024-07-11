@@ -10,7 +10,7 @@ Update: Jul. 9, 2024
 AH4_H4sIAAAAAAAACu1YS3ObMBD+Kx7OTscG/MrNIc6jYyeZwLQzzeSgYhk0xogK0cbN+L93hRDmaU/SXtr6hvfx7bfa1a6SV22acGqhmMfWytPOX7VZiL4GeBoE2jlnCe5qQjknId4rl0p1C1/6eNLVHhihjPCtdt4HaTx7cYNkiZd7sbDfSawFpa4vwNIPXXylOMNxV7uOHJ/h2KcBSPq9Xgn5MHSKMRmVPHpHyVh+slEMzH7PPEJBedEgwC5vORHA6Re99OMsKFsSFLTg9fXhsHTGZuZ2RWJ/tsVxIYFBJYHBoJTAUNUArbHtkxW/QCRNQwhiJbA5cteACmBZZeq4RdRJhvqAOMGhiwt8hlW/YflAdeXKyE9sIS47o6nNgEQVTK9Ux8jAHB8FBK3jK/SdMoFXEqjsjG5Z/ohd+h2DfV+cWQsFsxRQHecF8a7RJs17GnoBZrEKoktXY9Qza+xLUOMdYM1eOEPZPRSFcKj9A0W3IU8IJzS8RiRUZ3sGLTZPGF7gOEYehNa0rnaXktDuKNxWgGuAmNOYvwXiAejiZh7amdail0FS/Z6CHcGNYSiwEsZwyN+fSwXodzJq5FTLqzFganVFmYuXglo2ffowf2QH2JxG4n6S0LM5jtLBuM8h65Ipezf1IgJwybWZyxfKPMo6Z517hkIPd2yXkQgQ5yTm9ytBBJrzSXaZoJlPYZlDG5NPEBIueYA7wkJEvaNsg4IbStcCQk2Azxilv4UcSOWXaYWCGG6T/J0pRTbqmmUiZxtBNLM/EpNFYdqc0bCwolrcHbLBrHJ7FyTMVVCJyYdeLVTPKISaYw+HS8S2fyCHFPiSJmBcORVpoQ8nucE+xVaTJmpFKwfq3BZpNNCN3KQtVsnoQLTMTvT5dMUxs1Di+fBQ2IiFAs3cdAHSpwQ0TrqxxEdhFlsIDj6Yco43EVdnKWwcxDwsMe/DYJtiCJGyaZjUxmgwqa/yA2tYvB/U9FK9/Ii/JYThJXDkidiG4oHS0uBHGvatvXbqnbf1zntrLo5bVLLSQumsgFrJIouqSpksaIuxqrYor5TmlW3xKFR+7yRi5q14gFduUyd4zL1i1Uj5GEbdsJrE5Y1z0+Asg7coc9QGfcug2XXrS8w0xgOjfYlZyOUJYp2PxPurN9gCvRRkhnnaaqetdtpq/86L6LTV/t+t9qz+VMv+W/aUC+Sie3re/QI1z45wuxMAAA==
 ```
 
--> Fish: Copper Shark <img src="https://ffxiv.gamerescape.com/w/images/0/07/066472_hr1.png" width="16" height="16">
+-> Fish: Copper Shark <img src="https://ffxiv.gamerescape.com/w/images/0/07/066472_hr1.png" width="16" height="16"> **(Cloudy Weather Only)**
 
 -> Bait: <img src="https://ffxiv.gamerescape.com/w/images/a/ad/Ghost_Nipper_Icon.png" width="16" height="16"> Ghost Nipper
 
