@@ -8,6 +8,6 @@
 * [Endwalker Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Relic)
 * [Shadowbringers Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Shadowbringers-Fishing-Relic)
 # Misc
-* [Scrip Farming (Updated to Dawntrail)](https://github.com/PunishXIV/AutoHook/wiki/Scrip-Farming-%5BUpdated-to-DT%5D)
+* [Scrip Farming (Updated to Dawntrail)](https://github.com/PunishXIV/AutoHook/wiki/Scrip-Farming)
 * [Ocean Fishing](https://github.com/PunishXIV/AutoHook/wiki/Ocean-Fishing)
 * [The Diadem](https://github.com/PunishXIV/AutoHook/wiki/The-Diadem)
