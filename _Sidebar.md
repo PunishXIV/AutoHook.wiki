@@ -11,3 +11,4 @@
 * [Scrip Farming (Updated to Dawntrail)](https://github.com/PunishXIV/AutoHook/wiki/Scrip-Farming)
 * [Ocean Fishing](https://github.com/PunishXIV/AutoHook/wiki/Ocean-Fishing)
 * [The Diadem](https://github.com/PunishXIV/AutoHook/wiki/The-Diadem)
+* [Others](https://github.com/PunishXIV/AutoHook/wiki/Others)
