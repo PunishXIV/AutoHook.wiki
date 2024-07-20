@@ -35,6 +35,16 @@ AH4_H4sIAAAAAAAACu1X32+bMBD+VyKeUylAyI++pTRNK6VpNSLtoeqDRxywQjAzpmtX5X/fHWACBJqk
 ```
 ## <img src="https://ffxiv.gamerescape.com/w/images/6/6a/Purple_Gatherers%27_Scrip_Icon.png" width="28" height="28"> Purple Gatherers' Scrip (Fishing)
 
+### Thunderbolt Shark
+* Bait: Brute Leech
+* Location: Dravania - The Dravanian Forelands ( 31.5  , 5.7 )
+* Notes: Supposedly better than Fleeting Brand (if Pipira Pira **isn't** up for the full window as well)
+ Eorzean Time: 10pm - 3:59am, not during Clouds, Fog, or Dust Storm
+
+```
+AH4_H4sIAAAAAAAACu1X227iMBD9lSrPVCIh4dI3SulFol20QdqHqg9uYohFiFnH6bZb8e87k8QhVyDdlXZX6gsK45njM+Nje/yujSPJJySU4WS50i7etWlAnn069n3tQoqIdjQcnLGA7gddNXQHX8Zw1NHmgnHB5Jt2oYM1nL46fuRSd29G/12Cdc+54yFY/GHgV4zTH3a0m+3CEzT0uA8WvdstIB+GjjFGg0JE9yiZiRdtGhIz9a55mNFIgXDfp45sxtHzUcZxUly4jPgNeH3dLODpvTTsmoXe9I2GqqIwsVVKwLKKJTXVmpA1tT22lJeExXmgIVQGWxJnDbCAlq5UFbgAa6WwcyIZDZwm6QDBfhmnXyA4VECC/aQTIhPhKBLlYKMkmH4avfCIz8g6vCYvXCBAwaCy63WK9q/U4S8U/HUsWp3ygYJZmNBIJ7xkqxuyidMeByufilBNYiShvUHXrLAvQA13gDV9lYIU9mVGANdlwe0fZHsXyIhJxoMbwgJVnnOQyCwS9J6GIVkBE03raA8xJ+2Bw2be1ULMeCjbQMyBPa3noZ1rDePJJPH4noK9hR0kiD+JhKCB/HguJaDfyaiWUyWv2gljr2suHBpvIHBTCxcbXbQiJd0Y4LmWqMSWfIubmAUrW1KI0POJpUoaiw/nk0cAgtloGrLwosCl4pn78mxKfcCasVB+WSIFkO7je0wGCSoCKfsmDpcikvRsRilsW5jsgYsN8W85X2O8Ohu+URL/RztwyWS+JH4I5Ur+p4P5OqamxdsWpjL1AR7GCtOWgge5XXM8vNvLhc/oigYuEW9/gFcMfMUjcD6SaSHQ6I+yuH02bSNPSaQmeCHYtiXdgWX0ssiWhAux7Smn4bh5xktJxYREKw86lg3eZKDOul0V9zSg2viuxI/cJVBz0vcG1qjaCxy4x7EfUcedEvxX+j1igrowlYzwNsWG58RdcJrYTwtuLfVPRf/niv6ohJEVCrO0I9CMTBPNohoTW1KkBmdVQdRfYs3q0hCRq9s+COfMdtYBXplPleCx8JJXLeVjGFXHchJXt4vbmuBk8obBDLVmvEEsuyd1i6fPrsfMkFzkcKsXb/ShMWy+0cstwiGV3rnQDTEHGiOQJuInDuMNj4KCG5TGGpW74Z5VeQjYkVgSOO98vGzTJ441so48AvAt8s88OffdXJseDv0xcoKVi4uW7+rSZhM/E/PerXpQ7Drl9R6YBxjM2ZYJcjaHn7+61nWPx8+lb7n0T7tfvl7gNu4RAAA=
+```
+
 ### Fleeting Brand
 
 * Bait: Versatile Lure
