@@ -35,7 +35,7 @@ AH4_H4sIAAAAAAAACu1X32+bMBD+VyKeUylAyI++pTRNK6VpNSLtoeqDRxywQjAzpmtX5X/fHWACBJqk
 ```
 ## <img src="https://ffxiv.gamerescape.com/w/images/6/6a/Purple_Gatherers%27_Scrip_Icon.png" width="28" height="28"> Purple Gatherers' Scrip (Fishing)
 
-### Thunderbolt Shark
+### Thunderbolt Eel
 * Bait: Brute Leech
 * Location: Dravania - The Dravanian Forelands ( 31.5  , 5.7 )
 * Notes: Supposedly better than Fleeting Brand (if Pipira Pira **isn't** up for the full window as well)
