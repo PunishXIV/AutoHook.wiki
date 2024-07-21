@@ -3,7 +3,10 @@
 # Big Fishing
 * [ARR Big Fish](https://github.com/PunishXIV/AutoHook/wiki/ARR-Big-Fish)
 * [HW Big Fish](https://github.com/PunishXIV/AutoHook/wiki/HW-Big-Fish)
+* [Stormblood Big Fish](https://github.com/PunishXIV/AutoHook/wiki/Stormblood-Big-Fish)
+* [Shadowbringers Big Fish](https://github.com/PunishXIV/AutoHook/wiki/Shadowbringers-Big-Fish)
 * [Endwalker Big Fish](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Big-Fish)
+* [Dawntrail Big Fish](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Big-Fish)
 # Relics
 * [Endwalker Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Relic)
 * [Shadowbringers Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Shadowbringers-Fishing-Relic)
