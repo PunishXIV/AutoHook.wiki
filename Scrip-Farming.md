@@ -73,7 +73,7 @@ AH4_H4sIAAAAAAAACu1YW3PaOhD+K4yfeqa0w80Q542QGzMkzQR6+tDpg4oF1kRIHFlOQzv89+7Klm/Y
 
 * Bait: Popper Lure
 
-*Location: Yak'Tel - Moxutural Zooj (21.2x, 21.3y)
+* Location: Yak'Tel - Moxutural Zooj (21.2x, 21.3y)
 
 * Always available, and this preset should catch this fish exclusively while always using Prize Catch and BGF when possible.
 
