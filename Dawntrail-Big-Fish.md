@@ -2,6 +2,7 @@
 ```
 Don't forget to add the exported code in the ``` tag, like this
 ```
+https://ff14fish.carbuncleplushy.com/
 ## 7.1
 ### Thunderswift Trout ![028666](https://github.com/user-attachments/assets/81283859-3e2b-427a-a8f3-7c8b3669f8ab)
 * Bait: Red Maggots ![40px-Red_Maggots_Icon](https://github.com/user-attachments/assets/f4fed051-9784-4534-b9b9-ea82c31231bc)
