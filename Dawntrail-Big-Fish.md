@@ -26,3 +26,5 @@ Don't forget to add the exported code in the ``` tag, like this
 ```
 
 ```
+
+### All 5 others from 7.1 are Red Maggots ![40px-Red_Maggots_Icon](https://github.com/user-attachments/assets/f4fed051-9784-4534-b9b9-ea82c31231bc) and don't have other requirements (just use surface slap and only hook !!!)
