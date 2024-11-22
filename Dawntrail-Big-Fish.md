@@ -22,7 +22,7 @@ https://ff14fish.carbuncleplushy.com/
 
 ### Stardust Sleeper ![028132](https://github.com/user-attachments/assets/a77c7af0-915a-435e-ba95-da6eb7c4f438)
 * Bait: Crimson Lugworm ![Crimson Lugworm](https://ffxiv.gamerescape.com/w/images/thumb/d/d2/Crimson_Lugworm_Icon.png/40px-Crimson_Lugworm_Icon.png)
-* Skill: Patience II ![Patience 2](https://ffxiv.gamerescape.com/w/images/thumb/f/f7/Patience_II_Icon.png/40px-Patience_II_Icon.png) mooch Sharknose Goby
+* Skill: Patience II ![Patience 2](https://ffxiv.gamerescape.com/w/images/thumb/f/f7/Patience_II_Icon.png/40px-Patience_II_Icon.png) mooch Sharknose Goby into mooch Yak T'el Crab
 * Zone: [Yak T'el - Xty'iinbek Tsoly](https://ffxivteamcraft.com/db/en/fishing-spot/318) **from 20-24** (Weather and Time uncertain)
 ```
 
