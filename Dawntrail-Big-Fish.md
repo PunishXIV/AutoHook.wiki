@@ -8,7 +8,7 @@ Don't forget to add the exported code in the ``` tag, like this
 * Skill: Ambitious Lure ![40px-Ambitious_Lure_Icon](https://github.com/user-attachments/assets/89bf5259-5add-4594-a4a3-a6617d74dbb1)
 * Zone: [Heritage Found - The Driftdowns](https://ffxivteamcraft.com/db/en/fishing-spot/324) **from 9-11**
 ```
-wip
+
 ```
 
 ### Moongripper ![029940](https://github.com/user-attachments/assets/45d64c16-3289-4895-ab53-3e2ed849b8b5)
@@ -16,7 +16,7 @@ wip
 * Skill: Modest Lure ![40px-Modest_Lure_Icon](https://github.com/user-attachments/assets/725a0f30-aa52-4cd6-b2f6-0d360dfc219d)
 * Zone: [Urqopacha - Sunken Stars](https://ffxivteamcraft.com/db/en/fishing-spot/297) **from 12-14**
 ```
-wip
+
 ```
 
 ### Stardust Sleeper ![028132](https://github.com/user-attachments/assets/a77c7af0-915a-435e-ba95-da6eb7c4f438)
@@ -24,5 +24,5 @@ wip
 * Skill: Patience II ![Patience 2](https://ffxiv.gamerescape.com/w/images/thumb/f/f7/Patience_II_Icon.png/40px-Patience_II_Icon.png) mooch Sharknose Goby
 * Zone: [Yak T'el - Xty'iinbek Tsoly](https://ffxivteamcraft.com/db/en/fishing-spot/318) **from 20-24** (Weather and Time uncertain)
 ```
-wip
+
 ```
