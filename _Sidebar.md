@@ -15,3 +15,4 @@
 * [Ocean Fishing](https://github.com/PunishXIV/AutoHook/wiki/Ocean-Fishing)
 * [The Diadem](https://github.com/PunishXIV/AutoHook/wiki/The-Diadem)
 * [Others](https://github.com/PunishXIV/AutoHook/wiki/Others)
+* [Hunt Spawning](https://github.com/PunishXIV/AutoHook/wiki/Hunt-Spawning)
