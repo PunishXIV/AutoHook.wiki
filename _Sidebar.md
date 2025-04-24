@@ -8,6 +8,7 @@
 * [Endwalker Big Fish](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Big-Fish)
 * [Dawntrail Big Fish](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Big-Fish)
 # Relics
+* Dawntrail Fishing Relic
 * [Endwalker Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Relic)
 * [Shadowbringers Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Shadowbringers-Fishing-Relic)
 # Misc
