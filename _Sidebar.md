@@ -8,9 +8,9 @@
 * [Endwalker Big Fish](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Big-Fish)
 * [Dawntrail Big Fish](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Big-Fish)
 # Relics
-* [Dawntrail Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic)
-* [Endwalker Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Relic)
 * [Shadowbringers Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Shadowbringers-Fishing-Relic)
+* [Endwalker Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Relic)
+* [Dawntrail Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic)
 # Misc
 * [Cosmic Exploration Presets](https://github.com/PunishXIV/AutoHook/wiki/Cosmic-Exploration)
 * [Scrip Farming (Updated to Dawntrail)](https://github.com/PunishXIV/AutoHook/wiki/Scrip-Farming)
