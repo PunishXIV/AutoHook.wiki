@@ -61,7 +61,7 @@ AH4_H4sIAAAAAAAACu1X227iMBD9lSrPVCIh4dI3SulFol20QdqHqg9uYohFiFnH6bZb8e87k8QhVyDd
 * Bait: Brute Leech
 * Location: Dravania - The Dravanian Forelands ( 31.5  , 5.7 )
 * Eorzean Time for **Thunderbolt Eel**: 10pm - 3:19am
-* Eorzean Time for **Amber Salamander**: 6am - 12pm
+* Eorzean Time for **Amber Salamander**: 6am - 12am
 * Notes: Same as above, but with slightly optimized GP usage, and works both for Thunderbolt Eel and Amber Salamander. Still much better to use when Pipira Pira **isn't** up for the full window (that being during Clouds, Fog, or Dust Storm). Can still use when it's up, but with much less scrip/window ratio.
 
 ```
