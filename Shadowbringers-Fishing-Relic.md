@@ -1,4 +1,4 @@
-## ${\sf \color{orange}Step \space 1 \space : \space Skysteel \space Tool \space + \space 1}$
+## 🟠 Step 1 : Skysteel Tool + 1
 
 Fish: Thinker's Coral (40)
 
@@ -13,7 +13,7 @@ AH3_H4sIAAAAAAAACu1YTW/iPBD+K1Yue2FXpHx06a1L6RaJfqih6mH1auUGQyyCg2ynLYv633dsJ84n
 ```
 
 
-## ${\sf \color{orange}Step \space 2: \space Dragonsung \space Tool}$
+## 🟠 Step 2: Dragonsung Tool
 
 Fish: Dragonspine (60)
 
@@ -29,7 +29,7 @@ Bait: Signature Skyballs
 AH3_H4sIAAAAAAAACu1YW2/iOhD+K1Zezgu7IhRo6RsLdIvUmwpVj7Q6WrnBgEWIUWzasqj//YwvceIkBLrw2DeYm79v7BlPvPW6a8F6mAvem868y603iPBLSLph6F2KeE1qXp9FooejgIS3jAXzRCx9bmhEUp9Jovq5Gs9jwucsBFF9Z4RrEq7G5F14l55X8+7wEmIpOEjGRip4zRtCjMZFx4nafWGvJMVHuBN9ikMO8m4gKIvGmxVY+h8asLHYeupHw8Fu3Bzwfv2T8J84QcoKDYcJ+PbF8eDvo3CjLIaRWFOps6aVBP4m+9rMgO+cnybzvfl6KdP9e83J85xElsfgPSBkwhXUU+yF1nLUW8cxiYRlYxgqHJpb0683P0FOi0u5sTAkgThxJSRRLVj/uJ1oWrTxhGIo7603jF5JnAgeYspiKjapcxiyt3uwCPBq2EuW+h1o8xvKAe8vCCLI0odkNNptqFL5D+qqWa9/1FJdvd72m77VnrWyWleVc/TbHT/VNlyto/OdoF9wvrLzubPzX62yes8/exUkdabr15zHYgGbYjukghumgq8onw82hO+9vlqtU7RMuRxS69lW1DpJ37zFCzKa06n4ganqnlLAE8FI4GABHGGtapKHUBzPKUdLOpsLFLBoGtJAoDcq5kjdeOM5Dile/MPRFX5lcUrdIkQKor3QP5WAilvxAQtKwDTdSZuCVGX8H8lULjfAcbgZUwlv343Zap9i+y0Qu/vtk+w+3Dd/SA8LPZA96bFAzzjD+6jXt5xAJcefZ9iu4QQA0gCHMkCZgVzolYxCvDpsPoKm8Ncp+o6S1CAcTZDdOXVW4HSFIYqYQC8EwcwzQW9ADynSSLFGWGHNJDrVZU7aaZJtTjjX5xvy7QiSUjurufJHEsByseqPKs2mp/ErGmfyf/wEWl2ehSo0CSuWbZK05rHlCWkbvIsYOx9FKcPRG15JLHaK/YlpOpFLzZhJm5x+myAfTKi4TSrqm9ykQsQblslwSUSt3xPxATJAdqDUulKc3jev1N/BVOqvLay/6uMrmGJjKFldOzsyVWp1QL5yfjuyVmp1UO6q0GczUGqXy2MV1opYmZw+SqMeW0eCxCYm2JsggFvLDK3R9Q8k724azdAjgZpCI0FWqIH6MZ6xiK/0B7Yc5O+nMldczfO5IUgqZJRMvkZ0FmGxjgkaLTYvGJ4KdOrO6v5ZG1BcM7Z4JniRi5SI00+/cn3/eny9Q6XaPPTRkjafN7m7H++wkjUuLeVddt5xZZnP61Q5EjGLZvkekGqqCGkLh1LBfw8r16ial7ZVt/RZXupwS9Q3ZEaiCY43ZfCssoqhNdpF0hrs4Vmwq6ZqzfNsi6gTC3mDrblgS6uRPtk5os/WgD8vHcd0lUg1cWkKdAtDmpFLBrlZxfGT+tE6nuLA5XZD9HDP4ZM7DXqL3+XA1ychBrKt5ne4U29plJE1pEiyg9cNKY6zvonQ2NaNe5l4JNiqO4Xm0sNruIzT+86V39ClHNjlUGA1aWtyvEwDkp0H1pAfWbrfmMv3lxXoHlPsP8NZxGKY74oPX7mu5HY1/XjVPr/4KGGlI5eTau8hldvWrXqag9Q/RRPoyfnzkBxlMzh1XzENJT3HALzVav92l85SGpcWGnR+9Udq57BxVj7qxHRCODKHEKlT6LxiWp7qNTYZ/lud4+dR5+BvTzKfp4QKsDOUcmQNoeO/Zb9elfe8KodveMNP/66czIAlA99Bs6MpbKipdEaDGahkIiuMcqnrHYGz5+JUIpi4COZpoZc1w4//AYS1pJR/GQAA
 ```
 
-## ${\sf \color{orange}Step \space 3: \space Augmented \space Dragonsung \space Tool}$
+## 🟠 Step 3: Augmented Dragonsung Tool
 
 Fish: Petal Shell 
 
@@ -48,7 +48,7 @@ AH3_H4sIAAAAAAAACu1YW2/iOhD+K1Zezgu7Itx26VuX0i0Svaih6sPqaOUGQyxCgmynLQf1v+/YTpw4
 
 
 
-## ${\sf \color{orange}Step \space 4: \space Skysung \space Tool}$
+## 🟠 Step 4: Skysung Tool
 
 Fish: Allagan Hunter 
 
@@ -65,7 +65,7 @@ AH3_H4sIAAAAAAAACu1YWW8iORD+K1a/7AszosORIW8MIQMSOZQmykqj1chpDFg0bmS7k7Ao/33LR99N
 
 
 
-## ${\sf \color{orange}Step \space 5: \space Skybuilder's \space Tool}$
+## 🟠 Step 5: Skybuilder's Tool
 
 
 Fish #1: Flintstrike 
