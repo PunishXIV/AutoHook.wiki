@@ -4,7 +4,7 @@ Fish: Thinker's Coral (40)
 
 Location: The Dravanian Hinterlands (X: 20, Y:20)
 
-Bait: Signature Skyballs
+🍥 Bait: Signature Skyballs
 
 **This preset assumes you are over 900gp with or without food and have cordials.**
 
