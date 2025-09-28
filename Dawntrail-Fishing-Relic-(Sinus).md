@@ -2,6 +2,9 @@
 If a mission isn't available to you, pick up a different one from the same rank then abandon until it is.
 
 ## The Moon
+Quick Access:
+[D Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Sinus)#d-rank)
+[C Ranks]()
 
 ## D Rank
 ### Lunch Emergency
