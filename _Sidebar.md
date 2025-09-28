@@ -10,7 +10,7 @@
 # Relics
 * [Shadowbringers Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Shadowbringers-Fishing-Relic)
 * [Endwalker Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Relic)
-* [Dawntrail Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic)
+* [Dawntrail Fishing Relic - Sinus](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Sinus))
 * [Dawntrail Fishing Relic - Phaenna](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna))
 # Misc
 * [Cosmic Exploration Presets](https://github.com/PunishXIV/AutoHook/wiki/Cosmic-Exploration)
