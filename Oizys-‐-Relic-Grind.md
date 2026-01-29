@@ -1,4 +1,4 @@
-``````EX: Large Mutant Distribution Survey
+EX: Large Mutant Distribution Survey
 Target: Elongated cameroceras
 Bait: Freshwater Athrolures
 Location: Oizys - Collasped Tunnel (20.4, 10.7)
