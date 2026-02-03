@@ -12,6 +12,7 @@
 * [Endwalker Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Relic)
 * [Dawntrail Fishing Relic - Sinus](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Sinus))
 * [Dawntrail Fishing Relic - Phaenna](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna))
+* [Dawntrail Fishing Relic - Oizys](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys))
 # Misc
 * [Cosmic Exploration Presets](https://github.com/PunishXIV/AutoHook/wiki/Cosmic-Exploration)
 * [Scrip Farming (Updated to Dawntrail)](https://github.com/PunishXIV/AutoHook/wiki/Scrip-Farming)
