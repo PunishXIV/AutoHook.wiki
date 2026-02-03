@@ -4,9 +4,9 @@ If a mission isn't available to you, pick up a different one from the same rank 
 ## Oizys
 Quick Access:  
 [D Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#d-rank)    
-[C Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#c-ranks)   
-[B Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#b-ranks)  
-[A Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#a-ranks)  
+[C Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#c-rank)   
+[B Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#b-rank)  
+[A Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#a-rank)  
 [Weather](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#weather)  
 [Timed](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#timed)   
 [Critical](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#critical)  
