@@ -9,6 +9,7 @@ Quick Access:
 [A Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#a-rank)  
 [Timed](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#timed)   
 [Weather](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#weather)  
+[Sequential](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#sequential)  
 [Critical](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#critical)  
 
 ## D Rank
@@ -146,6 +147,8 @@ AH4_H4sIAAAAAAAACu1Wy27bOhD9lYCrW0AC9H7tXF8nN4CbBJGLFgi6oKWxRZgWVZJK6wb+94KSaFvy
 ```
 AH4_H4sIAAAAAAAACu1Xy27bOBT9lYKrKUYCJJHUwzvHk6QBnAdiFxkg6IKWKIswLboklTYN/O8DSqIt+ZUizaLAdCeTl4f3XB5eHr+AYaXFiCitRvkcDF7AeUlmnA45BwMtK+oAMzlmJd1OZnbqKgODIE4ccCeZkEw/g4HvgCt1/j3lVUaz7bCJXzdY10KkhQGrPwLzVeOEsQMuV9NCUlUInoGB73k95NPQNUYS9VZ4ryYzKqqlzQD5HnolBbtKcE5TfaQiyPf87qrg9SyEzBjhR/D8IAx7NUbtsgumivNnqjoE8A4BjHsEQnsGZEEnBcv1GWE1DTOg7MBEk3ShwAC3VQ3jfdwuatKi3hHNaJnSTj7h7rqwX9DALpXsBx0R3SjjkMzCeA8s2Dkd2IJNC8IZWagL8iSkwesNWHbQ6Y/f01Q8UQkGvqmZ3RP1drD1O2PzS7KsiQ7LOadSWdTAAQ9MF1cZLTVLCR9ZEgc4wchDe5x6+8X2vCquWSHEYlPawMPJrlhP6GztgPPvWpL2kptTnorJN7K6KnXFNBPlJWGlRXd9B4wrSa+pUmROwQAAB9zUhMGNKClwGoTnFQUDU/UDeGOh9Jvx7iRV9HCGwAVH5psd6/ltPpMVTbUkfFRJSUv9Tix3UN+N68Fs9xgf3L2OasQ40WJlegMr5xNNV7Uytrm3gh3K90m5C7ef6Te2nBGmLxjn6sT8fVWq28oifC7Z14qazEASwzz2gsCN/Tx30QzFbkLi3M1RACMfhmnohWDtgDFT+jY3WSoweGwEbkpgKWIvQOg4y5FQS7GQjHMDdiPkkvBP7XWzXe2Bkvq3GVdUb+5zTrja3O920nCzN70daqqH/Mh0S4s50VKU83dA9WAHdUzntMyIfN720p9E+EdUM77LtIkIwmQTsJf2fkgvhwNRU8lWx3aKcAA3Icf26gWd2K2NM3dimGsqR6SaF3rMlubh85uJ3ctSW55KNi+r+ei8GQf7OE72ncPpbrzpWlZm9/RrxSTNJproyjy+xg8d0d7Pael1bfyRwJsk8NYzt91uJKpS9x/u25I/f1b0oaDljaiN8fCJMG6kZpXW6YpRROI0pLnrw8h3URxTl4QwcnHmR5DgJCReANZfbFtsHffjZqDpjI8vYKdFetHxFnmnaJUJRSpZqd6D4J+6XVsfRJonsgkYLk0JtmGHXDROdr0R7JtZY44mlcxJSifc9LXWGuEEv2IU8doBv83fkMmKSJpX/BMpM5uFcYb4UB49CbX1g059jlfZVIwKmi42R9n5C+IZxr9qIrsu4s3ewSw+swzq/bqGoHUA5rMZ3oYduqVdp+AFNEMBchMcZi7KZqmbRDBwQxgij+AgC1MM1s6+5sPjBK6ZlEKqgsjFH8n//pIP/2eSzxIfwgglbggzz0URjt0koYlLsziiKMeYxM0z0OC2KT76EKEvW8f7YUqVZuX8w1/n//79sW+/8xR6JAkSF2ax76I08twZiaHrz3JMYJrPZhCD9X/Cbx30RRIAAA==
 ```
+
+## Sequential
 
 ## Critical
 ### Red Alert
