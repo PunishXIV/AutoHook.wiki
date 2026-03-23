@@ -19,4 +19,3 @@
 * [The Diadem](https://github.com/PunishXIV/AutoHook/wiki/The-Diadem)
 * [Others](https://github.com/PunishXIV/AutoHook/wiki/Others)
 * [Hunt Spawning](https://github.com/PunishXIV/AutoHook/wiki/Hunt-Spawning)
-* [TESTING VERSION ONLY DO NOT USE](https://github.com/PunishXIV/AutoHook/wiki/TESTING-VERSION-ONLY-DO-NOT-USE)
