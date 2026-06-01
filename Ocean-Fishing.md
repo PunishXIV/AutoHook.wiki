@@ -1,4 +1,4 @@
-#Ocean Fishing
+# Ocean Fishing
 
 These presets aim to get you the maximum points while using automatic ocean fishing
 <img width="632" height="346" alt="image" src="https://github.com/user-attachments/assets/e1fd8113-cfe0-47f3-9fb4-e82b1b052a75" />
