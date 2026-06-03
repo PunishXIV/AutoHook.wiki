@@ -3,14 +3,14 @@ If a mission isn't available to you, pick up a different one from the same rank 
 
 ## Oizys
 Quick Access:  
-[D Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#d-rank)    
-[C Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#c-rank)   
-[B Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#b-rank)  
-[A Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#a-rank)  
-[Timed](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#timed)   
-[Weather](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#weather)  
-[Sequential](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#sequential)  
-[Critical](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys)#critical)  
+[D Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#d-rank)    
+[C Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#c-rank)   
+[B Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#b-rank)  
+[A Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#a-rank)  
+[Timed](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#timed)   
+[Weather](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#weather)  
+[Sequential](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#sequential)  
+[Critical](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#critical)  
 
 ## A Rank
 
