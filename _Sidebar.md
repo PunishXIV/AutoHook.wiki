@@ -13,6 +13,7 @@
 * [Dawntrail Fishing Relic - Sinus](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Sinus))
 * [Dawntrail Fishing Relic - Phaenna](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna))
 * [Dawntrail Fishing Relic - Oizys](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Oizys))
+* [Dawntrail Fishing Relic - Auxesia](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia))
 # Misc
 * [Scrip Farming (Updated to Dawntrail)](https://github.com/PunishXIV/AutoHook/wiki/Scrip-Farming)
 * [Ocean Fishing](https://github.com/PunishXIV/AutoHook/wiki/Ocean-Fishing)
