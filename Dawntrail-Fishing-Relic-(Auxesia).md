@@ -7,7 +7,7 @@ Quick Access:
 [C Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#c-rank)   
 [B Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#b-rank)  
 [A Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#a-rank)  
-[Master](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#master) 
+[Master](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#master)  
 [Timed](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#timed)   
 [Weather](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#weather)  
 [Sequential](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#sequential)  
