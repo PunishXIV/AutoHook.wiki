@@ -1,4 +1,4 @@
-# StormbloodBig Fish
+# Stormblood Big Fish
 
 ### Argonautica
 ```
