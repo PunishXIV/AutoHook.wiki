@@ -5,7 +5,7 @@
 * [HW Big Fish](https://github.com/PunishXIV/AutoHook/wiki/(Big-Fish)-Heavensward)
 * [Stormblood Big Fish](https://github.com/PunishXIV/AutoHook/wiki/(Big-Fish)-Stormblood)
 * [Shadowbringers Big Fish](https://github.com/PunishXIV/AutoHook/wiki/(Big-Fish)-Shadowbringers)
-* [Endwalker Big Fish](https://github.com/PunishXIV/AutoHook/wiki/Endwalker-Big-Fish)
+* [Endwalker Big Fish](https://github.com/PunishXIV/AutoHook/wiki/(Big-Fish)-Endwalker)
 * [Dawntrail Big Fish](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Big-Fish)
 # Relics
 * [Shadowbringers Fishing Relic](https://github.com/PunishXIV/AutoHook/wiki/Shadowbringers-Fishing-Relic)
