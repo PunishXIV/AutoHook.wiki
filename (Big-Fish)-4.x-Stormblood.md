@@ -11,7 +11,7 @@ AH6_H4sIAAAAAAAACu1cbW+jOhb+KyNrP0IFBAjkW5pOu5E606qkml1VldaBQ+ItwVxj0uZW/e8rG5IQ
 ```
 
 
-### Benderole
+### Banderole
 ```
 
 ```
@@ -76,7 +76,7 @@ AH6_H4sIAAAAAAAACu1cW2/bOhL+KwWxj1Kguy9vjtPkBJs2Qeygiw0CLCWNZJ7Iog5JOfUJ8t8XpOS7
 ```
 
 
-### Hogoromo Koi
+### Hagoromo Koi
 ```
 
 ```
