@@ -18,6 +18,6 @@
 * [Scrip Farming (Updated to Dawntrail)](https://github.com/PunishXIV/AutoHook/wiki/Scrip-Farming)
 * [Ocean Fishing](https://github.com/PunishXIV/AutoHook/wiki/Ocean-Fishing)
 * [The Diadem](https://github.com/PunishXIV/AutoHook/wiki/The-Diadem)
-* [Others (Crafting)](https://github.com/PunishXIV/AutoHook/wiki/Others-(Crafting & Minions))
+* [Others (Crafting / Minions)](https://github.com/PunishXIV/AutoHook/wiki/Others-(Crafting))
 * [Hunt Spawning](https://github.com/PunishXIV/AutoHook/wiki/Hunt-Spawning)
 * [Testing Presets](https://github.com/PunishXIV/AutoHook/wiki/TESTING-PRESETS)
