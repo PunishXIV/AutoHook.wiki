@@ -17,7 +17,7 @@ AH6_H4sIAAAAAAAACu1caU/jvBb+KyPrSvdLgpI0S9sPV4KyDBIDiBaNrhDSdZPT1pc07ms7ZXgR//2V
 ```
 
 
-## Feast of Famine Quest Fishes
+## Quest - Feast of Famine (Legendary Fish)
 
 ### Endoceras
 * Updated 16 June 2026 for AH 6.0.0.41, tested successfully
