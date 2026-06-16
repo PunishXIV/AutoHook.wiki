@@ -7,7 +7,7 @@ They'll get fancier as you scroll further.
 * For basic Big Fish
 * Reassign the first Fish Caught to your target Big Fish as your quit criteria
 * Consider adding some Surface Slap fish to Fish Caught
-* Hooking for ! and !! already defaults to only catching if Surface Slap is not active
+* ! and !! bites already default to only hooking if Surface Slap is not active
 * Check all the tabs for weather conditions and/or times
 
 ```
