@@ -1,4 +1,5 @@
 # A Realm Reborn Big Fish
+Some of these presets take advantage of level 100 abilities.
 
 ## Quest - Beast of Brewer's Beacon
 ### Navigator's Brand
