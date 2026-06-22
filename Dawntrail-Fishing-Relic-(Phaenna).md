@@ -11,7 +11,7 @@ Quick Access:
 [C Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#c-rank)   
 [B Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#b-rank)   
 [A Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#a-rank)   
-[Sequence](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#master)   
+[Sequence](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#sequence)    
 [Timed](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#timed)   
 [Weather](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#weather)   
 [Critical](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#critical)   
