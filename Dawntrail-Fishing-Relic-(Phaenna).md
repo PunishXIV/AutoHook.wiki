@@ -7,14 +7,14 @@ These rotations were build for and using a pentamelded [High-tier gathering set]
 
 ## Phaenna
 Quick Access:  
-[D Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#d-rank)    
-[C Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#c-rank)   
-[B Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#b-rank)  
-[A Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#a-rank)  
-[Sequence](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#master)  
-[Timed](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#timed)   
-[Weather](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#weather)   
-[Critical](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Auxesia)#critical)  
+[D Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#d-rank)
+[C Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#c-rank)
+[B Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#b-rank)
+[A Ranks](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#a-rank)
+[Sequence](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#master)
+[Timed](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#timed)
+[Weather](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#weather)
+[Critical](https://github.com/PunishXIV/AutoHook/wiki/Dawntrail-Fishing-Relic-(Phaenna)#critical)
 
 ## D Rank
 ### [965] Aquatic Foodstuffs
