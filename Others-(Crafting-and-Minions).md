@@ -5,7 +5,7 @@ Don't forget to add the exported code in the ``` tag, like this
 
 ## Crafting
 
-### Goldentail (All i Pebre and Goldentail Pie Crafting Material)
+### Goldentail
 * Crafting material used for Ali i Pebre and Goldentain Pie
 * Bait: Red Maggot and Versatile Lure
 * Location: Heritage Found - Archeo Alexandria ( 21.5  , 32.3 )
@@ -38,7 +38,7 @@ Update: Jul. 27, 2024
 AH4_H4sIAAAAAAAACu1YS2/jNhD+K4bOUSFR79y8bpIGSLLByu0eFj1QImURkUUvRW3XDfzfO9TDlhQ5lhdpkQJ7k4acj9+Q8+DwWZuXki9wIYtFstIun7WrHEcZnWeZdilFSS80NXjHcnoYJO3QLXwhP7jQHgXjgsmtdmmCtLj6HmcloeQgVvN3NdY953GqwKoPpL4qHNe/0G42y1TQIuUZSEzD6CG/Dl1hBF5PwzhJZpGW65aBbRr2CQqtFs8yGssjOwI4ZlcLnWbBBWE4O4JnItcNBsTsPrE+73nEv8FxJTgr2hWuWZFebWnRsdUZQDpOD9Jtjws/0TBlifyAWWWxEhStIJQ4fgJUAGsO8SVuFzVoUB+xZDSPaYePO9Rz+3uPWlXB/qYLLGsnGvNIIDEEQ4OD9BuwZYozhp+Ka/yNC4XXE3Ss68k/0Rh2GOabas+OULB7CzrNgh/Y6gavK7vn+SqjomgXATf5zGQaZnjTQo0gW55hnzLO28FiV9+lwL2Y3uOog1vy8C+8uc1lySTj+Q1meXsWOnjvXSnoPS0KvAKqmnahPVSktQcOiaBB2G5AYu1G8e54IX8Y7xEso+MMNV07Ml6vWI0f+IQbCFOBs0UpBM3lG1k5QH0zW0fZvrB4dPVq1jUXMa2iEqa1h117WSj5RuUAlq9CSWHQ7BrUeOJcvI0dXbiK2O85+1pShav5xI894iDdiJNYtx1CdN+KsU7j2CRGkLixjTTAu2OF/JioNSA0vjxXqykD9gnD8h3nOMdHvtlQMVPDCu2BizXOfuP8Sem3yeczxdW/kgP5fZRUibONvmawu6WNqDbeNj2V1FrMUAqed4JuRP2e5Uq6ZOs6hfxivIA0rA7kHV3RnGCxfQOuFfCvvITJJ6zvKSI32OsdLDxXc4ohI8pLwTZn0vUcZO01zyTc0z2fcqOuAm6eSCoWuFylcIFaq+oJUTUWidUVC1y1Ks/qo60JVu3hSyxWtFb/mGfbaroSvVonnGB4m/FVnTh6FVF3qDaZtpHyiX4tmaAE+MhSFUJ1SZsYPtOiZJry2fHw0+3/525/zIdfvdPveqUGE58QMw70wHIT3U48rGOEXN1DkesnhkVjz4Hi8LK2QBthesdryx9Q28AVM/o+y8u+tgyywqDseO+j7EyoL9MKycmKMak0TA2Gf8nr3292n5bGJzvST8f4z9NhQK3IUJnQhLyo2wTZepSQQDcDJ/JdC1nQzGq7P9urd/NM82UvqDMkXMX713DPRMdTZbjhUlIyCyUYKvC21zaYr0XOLYHehsXQ5sCuqNXqCfM1L/PeNODgBMOO2Oq/ZahuPyxFgsFlq/Z6/N3GCZwTnbXq4t/N+9Whf/vhrk0pK8lC7Wq1od0+rune1GctPkwbS2wdX/MISkwSRTpNDKrbnh/rkeH54HrERl4U2V4AhRNcq8ZtvSWFV5Us5wWdwftOAvAzfRaW+YplcjanMlWFNyf9htI2/QgnsQfObFo6tIWmHqEAvDywCEEIErThabt/AF0POEjoFAAA
 ```
 
-### Cloudsail (7.1 Crafting Fish)
+### Cloudsail
 * Crafting material used for Ceviche and Cloudsail Meuniere
 * Bait: Versatile Lure / Cactuar Jig
 * Location: Shaaloani - Eastbound Zorgor (31.6, 34.6)
