@@ -21,4 +21,3 @@
 * [Others (Crafting and Minions)](https://github.com/PunishXIV/AutoHook/wiki/Others-(Crafting-and-Minions))
 * [Hunt Spawning](https://github.com/PunishXIV/AutoHook/wiki/Hunt-Spawning)
 * [Testing Presets](https://github.com/PunishXIV/AutoHook/wiki/TESTING-PRESETS)
-* [Class Quests](https://github.com/PunishXIV/AutoHook/wiki/Class-Quests)
