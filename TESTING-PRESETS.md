@@ -8,7 +8,7 @@ These are presets that are for testing only do not expect perfection!
 ```
 
 ### Ocean Fishing V2
-* updated 1 July 2026 1am
+* updated 4 July 2026 3pm
 * send feedback to Evias in Discord
 * both Indigo and Ruby routes complete
 ```
