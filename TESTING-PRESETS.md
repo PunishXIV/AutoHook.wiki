@@ -32,13 +32,16 @@ AH6_H4sIAAAAAAAACu1dWW/buhL+KwWfzYKSqM24L4m7nABdgthBgVP0gaJGtk5k0YeS0uYE+e8XlORN
 ```
 
 ### TESTING Ocean V3 - LEGENDS
-* Updated 21 July 2026
+* updated 21 July 2026
+* status - effectively the same as the Points optimizations, this first pass is making sure the presets are being selected properly
 ```
 
 ```
 
 ### TESTING Ocean V3 - ACHIEVES
 * updated 21 July 2026
+* status - 
+* Achievement criteria met on:  
 ```
 
 ```
