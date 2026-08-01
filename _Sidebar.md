@@ -20,4 +20,5 @@
 * [The Diadem](https://github.com/PunishXIV/AutoHook/wiki/The-Diadem)
 * [Others (Crafting and Minions)](https://github.com/PunishXIV/AutoHook/wiki/Others-(Crafting-and-Minions))
 * [Hunt Spawning](https://github.com/PunishXIV/AutoHook/wiki/Hunt-Spawning)
-* [Testing Presets](https://github.com/PunishXIV/AutoHook/wiki/TESTING-PRESETS)
+* [Testing Presets](https://github.com/PunishXIV/AutoHook/wiki/TESTING-PRESETS) 
+* [Custom Deliveries](https://github.com/PunishXIV/AutoHook/wiki/Custom-Deliveries) 
