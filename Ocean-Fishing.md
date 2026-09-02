@@ -5,6 +5,8 @@ These presets aim to get you the maximum points while using automatic ocean fish
 * This page's presets are referred to as "Ocean V2" on the discord and were updated 10 July 2026 for AutoHook 6.0.0.68
 * Support for blue and intuition fish have been added, make sure you have their special bait to pursue them!
 
+Ocean V2 presets (these) have been removed while the Ocean V3 presets are in testing.  This is mostly to limit confusion among new users - the Ocean V3 presets are based on Ocean V2, with added capabilities.
+
 ### POINTS
 ```
 
