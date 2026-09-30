@@ -12,6 +12,11 @@ These are presets that are for testing only do not expect perfection!
 WIP
 ```
 
+### Yellow Peacock Bass
+```
+WIP
+```
+
 
 ### LEVELING Ocean - Low Levels
 ```
